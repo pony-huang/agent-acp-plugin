@@ -21,7 +21,7 @@ ACP Chat 是一个 IntelliJ Platform 插件，用于在 IDE 内接入 ACP Agent�
 
 ## 界面
 
-![ACP Chat Tool Window](./image/example1.png)
+![ACP Chat Tool Window](./image/example3.png)
 ![ACP Chat Settings](./image/example2.png)
 
 ## 环境要求
